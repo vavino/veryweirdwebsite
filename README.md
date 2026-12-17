@@ -44,3 +44,35 @@ body {
 <p> <span style="color:red"> This sentence is pure fire!! </span> </p>
 
 <p> <span style="color:green"> This is ripe with possibility </span> </p>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(
+        270deg,
+        red,
+        orange,
+        yellow,
+        green,
+        blue,
+        indigo,
+        violet
+      );
+      background-size: 1400% 1400%;
+      animation: rainbow 10s ease infinite;
+    }
+
+    @keyframes rainbow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+<body>
+</body>
+</html>
