@@ -30,7 +30,12 @@ Look, as my friend, I need to warn you about my human with the telescope, and al
 
   Pursuant to our previous agreement regarding dairy infrastructure, the toaster has entered a union dispute with the oat milk and refuses to brown anything until Tuesday. Please advise on whether we should negotiate, replace the appliance, or simply eat cold cereal like civilized cryptids.
 <div class="clearfix"><img class="man" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfCsrECwsF3iAmdGycEOPZWlr7VYUpmcvKA09CzObUA&s=10">
-</head>
+</head><p>WOW I LIKE
+<span style="color:blue">blue</span> water.</p>
+
+<p> <span style="color:red"> This is so cool! </span> </p>
+
+<p> <span style="color:green"> I like FORSAKEN - Junica </span> </p>
 <body>
 </body>
 </html>
