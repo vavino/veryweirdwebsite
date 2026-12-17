@@ -4,7 +4,7 @@
   </text>
 
 
-<a href="[http://www.itw.codeberkeley.com](https://github.com/vavino/veryweirdwebsite/blob/main/page2)" target="_blank">page 2</a>
+<a href="https://github.com/vavino/veryweirdwebsite/blob/main/page2.html" target="_blank">page 2</a>
 
 
 <p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
