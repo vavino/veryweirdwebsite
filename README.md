@@ -1,9 +1,10 @@
-# veryweirdwebsite
+<head> 
+    # veryweirdwebsite
 
     Welcome to my very weird website!!!!!!!!!!
   </text>
 
-
+<body> 
  <a href="https://github.com/vavino/veryweirdwebsite/blob/main/page2.html" target="_blank">page 2</a>
 
 <p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
@@ -18,7 +19,6 @@ Look, as my friend, I need to warn you about my human with the telescope, and al
 
   Pursuant to our previous agreement regarding dairy infrastructure, the toaster has entered a union dispute with the oat milk and refuses to brown anything until Tuesday. Please advise on whether we should negotiate, replace the appliance, or simply eat cold cereal like civilized cryptids.
 <div class="clearfix"><img class="man" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfCsrECwsF3iAmdGycEOPZWlr7VYUpmcvKA09CzObUA&s=10">
-</head>
-<body>
+
 </body>
 </html>
