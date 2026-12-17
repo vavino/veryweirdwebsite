@@ -4,7 +4,21 @@
   </text>
 </svg>
  </head>
+:root {
+  color-scheme: light;
+  color: #17324d;
+  background: #d9efff;
+}
 
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 12% 18%, rgb(91 183 239 / 25%), transparent 34rem),
+    radial-gradient(ellipse at 90% 44%, rgb(91 202 220 / 22%), transparent 32rem),
+    linear-gradient(145deg, #d9efff 8%, #eaf7ff 52%, #c8e7fb 100%);
+  background-attachment: fixed;
+}
 <a href="[http://www.itw.codeberkeley.com](https://github.com/vavino/veryweirdwebsite/blob/main/page2)" target="_blank">page 2</a>
 
 
@@ -24,18 +38,3 @@ Look, as my friend, I need to warn you about my human with the telescope, and al
 <body>
 </body>
 </html>
-:root {
-  color-scheme: light;
-  color: #17324d;
-  background: #d9efff;
-}
-
-body {
-  min-height: 100vh;
-  margin: 0;
-  background:
-    radial-gradient(ellipse at 12% 18%, rgb(91 183 239 / 25%), transparent 34rem),
-    radial-gradient(ellipse at 90% 44%, rgb(91 202 220 / 22%), transparent 32rem),
-    linear-gradient(145deg, #d9efff 8%, #eaf7ff 52%, #c8e7fb 100%);
-  background-attachment: fixed;
-}
