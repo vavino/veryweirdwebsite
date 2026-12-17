@@ -8,7 +8,86 @@
   <link rel="stylesheet" href="style.css">  <!-- relative link to page CSS style page -->
 </head>
 <body class="colorPageThree">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rainbow Cats</title>
 
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 24px;
+      box-sizing: border-box;
+      text-align: center;
+      background: linear-gradient(
+        135deg,
+        #ff4d4d,
+        #ffad33,
+        #fff36b,
+        #66d96b,
+        #66c2ff,
+        #8a66ff,
+        #e66ac9
+      );
+      background-size: 400% 400%;
+      animation: rainbow 12s ease infinite;
+    }
+
+    @keyframes rainbow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .cat-gallery {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin: 32px auto;
+    }
+
+    .cat-gallery img {
+      width: 260px;
+      height: 260px;
+      object-fit: cover;
+      border: 8px solid white;
+      border-radius: 24px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: black;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Three Rainbow Cats</h1>
+
+  <div class="cat-gallery">
+    <img src="cat-one.svg" alt="A cute orange cat">
+    <img src="cat-two.svg" alt="A cute purple cat">
+    <img src="cat-three.svg" alt="A playful white kitten">
+  </div>
+
+  <nav>
+    <a href="index.html">Page One</a>
+    <a href="pageTwo.html">Page Two</a>
+  </nav>
+</body>
+</html>
     <h1>css 03</h1> <!-- Title -->
     <p>I like my new website with CSS styles! </p> <!-- paragraph -->
   <a href="index.html">Page One</a>  <!-- relative link to page one -->
@@ -16,7 +95,7 @@
     <div class="box">  <!-- div with a class selector -->
       <p> CSS is fun! </p>  <!-- paragraph -->
     </div>
-<div><p>Hello from my page THREE!</p></div>
+<div><p>MY PAGE THREE!!!!!!</p></div>
 
   
 </body>  <!-- colorPageThree -->
