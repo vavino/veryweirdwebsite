@@ -8,9 +8,7 @@ Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br />
 Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br /></p>
 <div class="clearfix"><img class="catburrito" src="https://www.theodysseyonline.com/media-library/image.jpg?id=55611897&width=1200&height=1200&coordinates=180%2C0%2C181%2C0">
 My left donut is missing, as is my right. Run outside as soon as door open plan steps for world domination but toy mouse squeak roll over yet fall asleep on the washing machine... </div>
-#relativeTop {
-  position: relative;
-  top: 25px;
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwDDfkDtQ8GYasdWdfq5qj-Rt9AS8uRUIubaaNrI1XiA&s=10
 }
 
 #relativeLeft {
