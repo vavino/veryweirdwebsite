@@ -1,18 +1,12 @@
 # veryweirdwebsite
-<head><svg width="800" height="150" xmlns="http://w3.org">
-  <defs>
-    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff0000" />
-      <stop offset="17%" stop-color="#ff7f00" />
-      <stop offset="33%" stop-color="#ffff00" />
-      <stop offset="50%" stop-color="#00ff00" />
-      <stop offset="67%" stop-color="#0000ff" />
-      <stop offset="83%" stop-color="#4b0082" />
-      <stop offset="100%" stop-color="#9400d3" />
-    </linearGradient>
-  </defs>
-  <rect width="100%" height="100%" fill="url(#rainbow)" rx="10" />
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="32" font-weight="bold">
+/* This is how you create a comment in CSS, they look different than html */
+
+body { font-family: Georgia; color: #C0C0C0; background-color: #FF0000;}
+
+/* The code below modifies all the content within the <h1> tags */
+
+h1 { font-family: Helvetica; color: #2096ba; }
+
     Welcome to my very weird website!!!!!!!!!!
   </text>
 </svg>
