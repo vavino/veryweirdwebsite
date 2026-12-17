@@ -1,25 +1,23 @@
 # veryweirdwebsite
-Add this inside your page’s `<head>` (or your CSS file) to make the background cycle through rainbow colors:
+<head><svg width="800" height="150" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff0000" />
+      <stop offset="17%" stop-color="#ff7f00" />
+      <stop offset="33%" stop-color="#ffff00" />
+      <stop offset="50%" stop-color="#00ff00" />
+      <stop offset="67%" stop-color="#0000ff" />
+      <stop offset="83%" stop-color="#4b0082" />
+      <stop offset="100%" stop-color="#9400d3" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#rainbow)" rx="10" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="32" font-weight="bold">
+    Welcome to my GitHub!
+  </text>
+</svg>
+ </head>
 
-```html
-<style>
-  body {
-    min-height: 100vh;
-    background: linear-gradient(
-      90deg,
-      red, orange, yellow, green, blue, indigo, violet
-    );
-    background-size: 400% 400%;
-    animation: rainbow 12s ease infinite;
-  }
-
-  @keyframes rainbow {
-    0%   { background-position: 0% 50%; }
-    50%  { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-  }
-</style>
-```
 <p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
   <span class="right">Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!</span><br />
   Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
