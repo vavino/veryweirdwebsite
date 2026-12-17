@@ -5,7 +5,20 @@
 
 
 <a href="https://github.com/vavino/veryweirdwebsite/blob/main/page2.html" target="_blank">page 2</a>
-
+ <defs>
+            <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ff4545" />
+              <stop offset="17%" stop-color="#ffad42" />
+              <stop offset="33%" stop-color="#ffe75c" />
+              <stop offset="50%" stop-color="#55e58b" />
+              <stop offset="67%" stop-color="#50bfff" />
+              <stop offset="83%" stop-color="#9b72ff" />
+              <stop offset="100%" stop-color="#f16ad1" />
+            </linearGradient>
+          </defs>
+          <rect width="800" height="150" rx="22" fill="url(#rainbow)" />
+          <text x="400" y="82" text-anchor="middle">Welcome to my GitHub!</text>
+        </svg>
 
 <p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
   <span class="right">Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!</span><br />
