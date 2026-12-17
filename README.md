@@ -2,8 +2,6 @@
 
     Welcome to my very weird website!!!!!!!!!!
   </text>
-
-
 <a href="https://github.com/vavino/veryweirdwebsite/blob/main/page2.html" target="_blank">page 2</a>
  <defs>
             <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -19,7 +17,6 @@
           <rect width="800" height="150" rx="22" fill="url(#rainbow)" />
           <text x="400" y="82" text-anchor="middle">Welcome to my GitHub!</text>
         </svg>
-
 <p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
   <span class="right">Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!</span><br />
   Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
