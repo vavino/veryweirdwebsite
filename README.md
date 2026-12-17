@@ -18,7 +18,7 @@
 </svg>
  </head>
 
-<a href="http://www.itw.codeberkeley.com" target="_blank">page 2</a>
+<a href="[http://www.itw.codeberkeley.com](https://github.com/vavino/veryweirdwebsite/blob/main/page2)" target="_blank">page 2</a>
 
 
 
