@@ -1,5 +1,25 @@
 # veryweirdwebsite
+Add this inside your page’s `<head>` (or your CSS file) to make the background cycle through rainbow colors:
 
+```html
+<style>
+  body {
+    min-height: 100vh;
+    background: linear-gradient(
+      90deg,
+      red, orange, yellow, green, blue, indigo, violet
+    );
+    background-size: 400% 400%;
+    animation: rainbow 12s ease infinite;
+  }
+
+  @keyframes rainbow {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+</style>
+```
 <p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
   <span class="right">Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!</span><br />
   Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
