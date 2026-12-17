@@ -5,7 +5,66 @@
   
   <body>
     <a href="pageTwo.html">Page Two</a> <!-- relative link to page two -->
+@font-face {
+    font-family: "Maguntia";
+    src: url(UnifrakturMaguntia-Regular.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
 
+h1 {
+    font-family: "Maguntia";
+color: blue; 
+    font-size: 40px;
+   }
+
+div { background-color: yellow;
+     width: 200px;
+     height: 100px;
+}
+
+p { color: green;
+   font-size: 20px;
+  }
+
+/*background color by page */
+/*USE hex color picker. Google it, and it will show. It is a free tool*/
+
+body.colorPageOne {
+  animation: colorShift 10s infinite alternate;              /* Gives the container height */
+    
+}
+@keyframes colorShift {
+  0%   { background-color: #ff7e5f; }
+  50%  { background-color: #feb47b; }
+  100% { background-color: #86a8e7; }
+}
+
+body.colorPageTwo {
+    background-color: #ee82ee80;
+}
+body.colorPageThree {
+    background-color: #ff000080;
+}
+
+/**** animation *****/
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  position: relative;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes myAnimation {
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:200px; top:0px;}
+  50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:200px;}
+  100% {background-color:red; left:0px; top:0px;}
     <a href="pageThree.html">Page Three</a>  <!-- relative link to page three -->
     <div id="jumbalaya"> <p> cajun seasoning with hot pepper sauce and shrimp = amazing!! </p> </div>
   </body>
