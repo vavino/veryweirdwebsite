@@ -3,8 +3,6 @@
     Welcome to my very weird website!!!!!!!!!!
   </text>
 
-       <text x="400" y="82" text-anchor="middle">Welcome to my GitHub!</text>
-        </svg>
 
  <a href="https://github.com/vavino/veryweirdwebsite/blob/main/page2.html" target="_blank">page 2</a>
 
