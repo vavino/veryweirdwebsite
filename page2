@@ -1,1 +1,82 @@
 page 2!!
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#d9efff">
+    <meta name="description" content="The world's best worst weird website.">
+    <title>veryweirdwebsite — welcome, probably</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <svg class="rainbow-banner" viewBox="0 0 800 150" role="img" aria-labelledby="banner-title">
+          <title id="banner-title">Welcome to my GitHub!</title>
+          <defs>
+            <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ff4545" />
+              <stop offset="17%" stop-color="#ffad42" />
+              <stop offset="33%" stop-color="#ffe75c" />
+              <stop offset="50%" stop-color="#55e58b" />
+              <stop offset="67%" stop-color="#50bfff" />
+              <stop offset="83%" stop-color="#9b72ff" />
+              <stop offset="100%" stop-color="#f16ad1" />
+            </linearGradient>
+          </defs>
+          <rect width="800" height="150" rx="22" fill="url(#rainbow)" />
+          <text x="400" y="82" text-anchor="middle">Welcome to my GitHub!</text>
+        </svg>
+        <p class="eyebrow">A highly questionable corner of the internet</p>
+        <h1>The wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!</h1>
+      </header>
+
+      <section class="ticker" aria-label="More welcomes">
+        <div class="ticker-track">
+          <span>Welcome to the wORLDs <s>BesT</s> wORST WwEBSiTE!</span>
+          <span aria-hidden="true">Welcome to the wORLDs <s>BesT</s> wORST WwEBSiTE!</span>
+        </div>
+      </section>
+
+      <section class="story-grid" aria-label="Important website news">
+        <article class="story-card cat-card">
+          <div class="artwork cat-art" role="img" aria-label="A cat tucked into a burrito">
+            <span aria-hidden="true">🌯</span><span aria-hidden="true">🐱</span>
+          </div>
+          <div>
+            <p class="card-label">BREAKING NEWS</p>
+            <h2>Flying sausage on the loose</h2>
+            <p>Look, as my friend, I need to warn you about my human with the telescope, and also I have to come clean about the flying sausage incident. Yes, I am secretly a flying sausage—specifically the one who swiped the walking cheeseburger's pickles. I didn't have cash, Mom refused to buy pickles, and now I need a getaway plan before the police catch up.</p>
+          </div>
+        </article>
+
+        <article class="story-card dog-card">
+          <div class="artwork dog-art" role="img" aria-label="A small dog"><span aria-hidden="true">🐶</span></div>
+          <div>
+            <p class="card-label">URGENT FACILITIES UPDATE</p>
+            <h2>The toaster is unionizing</h2>
+            <p>Pursuant to our previous agreement regarding dairy infrastructure, the toaster has entered a union dispute with the oat milk and refuses to brown anything until Tuesday. Please advise on whether we should negotiate, replace the appliance, or simply eat cold cereal like civilized cryptids.</p>
+          </div>
+        </article>
+
+        <article class="story-card man-card">
+          <div class="artwork person-art" role="img" aria-label="A mysterious person"><span aria-hidden="true">🕵️</span></div>
+          <div>
+            <p class="card-label">A VERY IMPORTANT OPINION</p>
+            <h2>WOW I LIKE <span class="blue">blue</span> water.</h2>
+            <p class="red">This is so cool!</p>
+            <p class="green">I like FORSAKEN - Junica</p>
+          </div>
+        </article>
+      </section>
+
+      <footer>
+        <span>Thanks for visiting!</span>
+        <span class="footer-star" aria-hidden="true">✦</span>
+        <span>Please do not feed the toaster.</span>
+      </footer>
+    </main>
+  </body>
+</html>
