@@ -1,90 +1,99 @@
-<html>
-  <head>
-    <link rel="stylesheet" type="text/css" href="style.css">
-  </head>
-  
-  <body>
-    <a href="pageTwo.html">Page Two</a> <!-- relative link to page two -->
-@font-face {
-    font-family: "Maguntia";
-    src: url(UnifrakturMaguntia-Regular.ttf);
-    font-weight: normal;
-    font-style: normal;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffd1dc">
+  <title>Welcome to My Very Weird Website</title>
+  <style>
+    * { box-sizing: border-box; }
 
-h1 {
-    font-family: "Maguntia";
-color: blue; 
-    font-size: 40px;
-   }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 32px 20px;
+      color: #382b3a;
+      font-family: Georgia, "Times New Roman", serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ffd1dc, #ffe9b8, #c8f2d0, #c8e8ff, #ead5ff);
+      background-size: 400% 400%;
+      animation: color-change 16s ease infinite;
+    }
 
-div { background-color: yellow;
-     width: 200px;
-     height: 100px;
-}
+    @keyframes color-change {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
 
-p { color: green;
-   font-size: 20px;
-  }
+    main { width: min(100%, 980px); margin: 0 auto; }
+    h1 {
+      display: inline-block;
+      margin: 12px 0 16px;
+      color: #663b68;
+      font-size: clamp(2rem, 6vw, 3.6rem);
+      animation: spin-text 12s linear infinite;
+    }
 
-/*background color by page */
-/*USE hex color picker. Google it, and it will show. It is a free tool*/
+    @keyframes spin-text { to { transform: rotate(360deg); } }
+    .intro { font-size: 1.15rem; }
+    .flower-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      justify-items: center;
+      align-items: center;
+      gap: 24px;
+      margin: 36px 0;
+    }
 
-body.colorPageOne {
-  animation: colorShift 10s infinite alternate;              /* Gives the container height */
-    
-}
-@keyframes colorShift {
-  0%   { background-color: #ff7e5f; }
-  50%  { background-color: #feb47b; }
-  100% { background-color: #86a8e7; }
-}
+    .flower-gallery img {
+      width: min(100%, 250px);
+      aspect-ratio: 1;
+      object-fit: cover;
+      border: 8px solid rgba(255, 255, 255, 0.9);
+      border-radius: 50%;
+      box-shadow: 0 12px 28px rgba(62, 42, 72, 0.2);
+      animation: spin-flower 18s linear infinite;
+    }
 
-body.colorPageTwo {
-    background-color: #ee82ee80;
-}
-body.colorPageThree {
-    background-color: #ff000080;
-}
+    .flower-gallery img:nth-child(2) { animation-duration: 23s; }
+    .flower-gallery img:nth-child(3) { animation-duration: 28s; }
 
-/**** animation *****/
+    @keyframes spin-flower { to { transform: rotate(360deg); } }
+    nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+    nav a {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 999px;
+      color: #493d4e;
+      background: rgba(255, 255, 255, 0.85);
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(62, 42, 72, 0.12);
+    }
 
-.box {
-  width: 200px;
-  height: 200px;
-  background-color: red;
-  position: relative;
-  animation-name: myAnimation;
-  animation-duration: 4s;
-  animation-iteration-count: infinite;
-}
+    nav a:hover { background: #fff; }
+    nav a:focus-visible { outline: 3px solid #663b68; outline-offset: 3px; }
 
-@keyframes myAnimation {
-  0%   {background-color:red; left:0px; top:0px;}
-  25%  {background-color:yellow; left:200px; top:0px;}
-  50%  {background-color:blue; left:200px; top:200px;}
-  75%  {background-color:green; left:0px; top:200px;}
-  100% {background-color:red; left:0px; top:0px;}
-    <a href="pageThree.html">Page Three</a>  <!-- relative link to page three -->
-    <div id="jumbalaya"> <p> cajun seasoning with hot pepper sauce and shrimp = amazing!! </p> </div>
-    <p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
-Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br />
-  Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
-Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br />
-Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
-Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br /></p>
-<p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
-  <span class="right">Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!</span><br />
-  Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
-Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br />
-  <span class="dontmove">Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!</span><br />
-Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br /></p>
-    <p>Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
-  <span class="right">Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!</span><br />
-  Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!<br />
-Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br />
-  <span class="dontmove">Welcome to the wORLDs <span class="strike">wORST</span> BesT WwEBSiTE!</span><br />
-Welcome to the wORLDs <span class="strike">BesT</span> wORST WwEBSiTE!<br /></p>
-  </body>
-  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Welcome to My Very Weird Website!</h1>
+    <p class="intro">Flowers that spin, text that spins, and a background that keeps changing its mind.</p>
+
+    <section class="flower-gallery" aria-label="Three rotating flower photographs">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Soft pink flowers blooming in a garden" loading="lazy" decoding="async">
+      <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="A bright bunch of flowers in the sunshine" loading="lazy" decoding="async">
+      <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Colorful flowers opening toward the light" loading="lazy" decoding="async">
+    </section>
+
+    <nav aria-label="Page navigation">
+      <a href="pageTwo.html">Page Two</a>
+      <a href="pageThree.html">Page Three</a>
+    </nav>
+  </main>
+</body>
 </html>
