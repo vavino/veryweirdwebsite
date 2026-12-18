@@ -29,13 +29,27 @@
     h1 {
       display: inline-block;
       margin: 12px 0 16px;
-      color: #663b68;
+      background: linear-gradient(90deg, #ff4d8d, #ff8c42, #f7d046, #43c59e, #4d96ff, #9b5de5, #ff4d8d);
+      background-size: 300% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
       font-size: clamp(2rem, 6vw, 3.6rem);
-      animation: spin-text 12s linear infinite;
+      animation: spin-text 12s linear infinite, rainbow-text 4s linear infinite;
     }
 
     @keyframes spin-text { to { transform: rotate(360deg); } }
-    .intro { font-size: 1.15rem; }
+    @keyframes rainbow-text { to { background-position: 300% 50%; } }
+    .intro {
+      background: linear-gradient(90deg, #d63384, #e67e22, #2a9d8f, #2878d0, #7b2cbf);
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-size: 1.15rem;
+      font-weight: bold;
+      animation: rainbow-text 6s ease-in-out infinite alternate;
+    }
     .image-gallery {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -71,7 +85,9 @@
       box-shadow: 0 4px 12px rgba(62, 42, 72, 0.12);
     }
 
-    nav a:hover { background: #fff; }
+    nav a:nth-child(1) { color: #d63384; }
+    nav a:nth-child(2) { color: #2878d0; }
+    nav a:hover { background: #fff; filter: saturate(1.5); }
     nav a:focus-visible { outline: 3px solid #663b68; outline-offset: 3px; }
 
     @media (prefers-reduced-motion: reduce) {
@@ -87,7 +103,7 @@
     <section class="image-gallery" aria-label="Three rotating flower photographs">
       <img src="https://www.theodysseyonline.com/media-library/image.jpg?id=55611897&amp;width=1200&amp;height=1200&amp;coordinates=180%2C0%2C181%2C0" alt="Cat burrito image from README.md" loading="lazy" decoding="async">
       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwDDfkDtQ8GYasdWdfq5qj-Rt9AS8uRUIubaaNrI1XiA&amp;s=10" alt="Little dog image from README.md" loading="lazy" decoding="async">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfCsrECwsF3iAmdGycEOPZWlr7VYUpmcvKA09CzObUA&amp;s=10" alt="Person image from README.md" loading="lazy" decoding="async">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfCsrECws9A6DqZMCICwO1Cx6nJZqL7MaZgUFv1GXQ&amp;s=10" alt="Person image from README.md" loading="lazy" decoding="async">
     </section>
 
     <nav aria-label="Page navigation">
